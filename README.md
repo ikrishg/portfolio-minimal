@@ -1,6 +1,6 @@
 # portfolio-minimal
 
-> **Status: archived project.** This was a minimal personal portfolio. It was replaced by [ikrishg/krishg.com](https://github.com/ikrishg/krishg.com) (the repo formerly named `hivemind`), which powers [krishg.com](https://krishg.com). The page is still published at <https://ikrishg.github.io/portfolio-minimal/>.
+> **Status: archived project.** This was a minimal personal portfolio. It was replaced by [krishg.com](https://krishg.com) (its source is a private repository). The page is still published at <https://ikrishg.github.io/portfolio-minimal/>.
 
 ![](https://github.com/user-attachments/assets/05a68a6d-f42f-4657-8846-2531977b796d)
 
@@ -22,4 +22,4 @@ Pushes to `main` publish to GitHub Pages through `.github/workflows/deploy.yaml`
 
 ## License
 
-[MIT](LICENSE)
+[GPL-3.0](LICENSE)
